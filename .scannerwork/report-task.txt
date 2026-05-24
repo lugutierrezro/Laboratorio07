@@ -2,5 +2,5 @@ projectKey=si-image-processing-lab
 serverUrl=http://localhost:9000
 serverVersion=26.4.0.121862
 dashboardUrl=http://localhost:9000/dashboard?id=si-image-processing-lab
-ceTaskId=877597e1-2463-492c-b7df-3694f1a96d1f
-ceTaskUrl=http://localhost:9000/api/ce/task?id=877597e1-2463-492c-b7df-3694f1a96d1f
+ceTaskId=c5ab564e-b975-4cd5-b7cd-a77ebda27efd
+ceTaskUrl=http://localhost:9000/api/ce/task?id=c5ab564e-b975-4cd5-b7cd-a77ebda27efd

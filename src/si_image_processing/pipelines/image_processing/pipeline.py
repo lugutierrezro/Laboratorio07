@@ -8,7 +8,13 @@ def create_pipeline(**kwargs):
         [
             node(
                 func=process_image,
-                inputs=["params:input_path", "params:output_path"],
+                inputs=[
+                    "params:input_path",
+                    "params:output_path",
+                    "params:rotation_angle",
+                    "params:filter_name",
+                    "params:watermark_text",
+                ],
                 outputs="processed_image",
                 name="process_image_node",
             )
