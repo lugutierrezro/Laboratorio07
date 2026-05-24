@@ -5,6 +5,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
+# Ensure the 'src' directory is in the Python path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+
+
 from kedro.framework.cli.utils import find_run_command
 from kedro.framework.project import configure_project
 
